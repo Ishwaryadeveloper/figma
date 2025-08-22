@@ -1,0 +1,448 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+*
+{
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+.no1
+{
+	width: 100%;
+	background-color: rgb(218, 240, 235);
+}
+.no1 .nav
+{
+	height: 50px;
+	width: 100%;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	padding: 0px 15px;
+
+}
+.no1 .nav .left
+{
+	font-size: 30px;
+	font-weight: 900;
+}
+.no1 .nav .leftin ul li
+{
+	display: inline;
+	padding: 0 15px;
+}
+.no1 .nav .leftin button
+{
+	color: white;
+	background-color: green;
+	padding: 5px;
+	border-radius: 5px;
+}
+.no1 .nav .center ul li
+{
+	display: inline;
+	margin: 0 15px;
+}
+.no1 .nav .right
+{
+	display: none;
+}	
+@media(max-width:992px)
+{
+	.no1 .nav .center
+	{
+		width: 85%;
+		position: absolute;
+		top: 80px;
+		right: 5px;
+		border: solid;
+		border-radius: 15px;
+		background-color: white;
+	}
+	.no1 .nav .center ul li
+	{
+		display: block;
+		margin: 0 15px;
+		text-align: center;
+		border-bottom: 1px solid rgba(255, 255, 255, 0.5);
+		padding: 5px 0;
+		color: black;
+	}
+	.no1 .nav .hide
+	{
+		display: none;
+	}
+	.no1 .nav .right
+	{
+		display: block;
+	}
+}
+.no1 .parent 
+{
+	display: flex;
+	justify-content: space-evenly;
+	align-items: center;
+	flex-wrap: wrap;
+	margin-top: 100px;	
+}
+.parent-left p  
+{
+	width: 40%;
+}
+.no1 .parent .parent-left
+{
+	width: 50%;
+}
+.parent-left h1,p,div
+{
+	padding: 10px 0;
+	font-family: "Roboto", sans-serif;
+}
+.no1 .parent .parent-right
+{ 
+	background-size: cover;
+	padding: 0 20px 0 0;
+	background-color: rgba(107, 194, 161, 1);
+}
+@media(max-width: 992px)
+{	
+	.no1 .parent-left
+	{
+		width: 100%;
+	}
+	.no1 .parent-left p,h1 
+	{
+		width: 100%;
+	}
+	.child1 .child1-right ul 
+	{
+		width: 100%;
+		flex-direction: column;
+		gap: 25px;
+	}
+	.child2
+	{
+		width: 100%;
+		flex-direction: column;
+	}
+}
+.child1
+{
+	width: 100%;
+	padding-bottom: 100px;
+}
+.child1 .child1-left
+{
+	width: 100%;
+	text-align: center;
+}
+.child1 .child1-right ul 
+{
+	display: flex;
+	justify-content: space-around;
+	align-items: center;
+	margin-top: 50px;
+	list-style-type: none;
+	font-size: 20px;
+	color: gray;
+}
+.child2
+{
+	width: 100%;
+	background-color: #fbfaff;
+	display: flex;
+	justify-content: space-evenly;
+	align-items: center;
+}
+.child2 .child2-left
+{
+	width: 40%;
+}
+.child2 .child2-left p
+{
+	width: 100%;
+	text-align: justify;
+}
+.child2 .child2-right p
+{
+	width: 80%;
+	text-align: justify;
+	margin-left: 50px;
+}
+.child2 .child2-right
+{
+	width: 40%;
+}
+.child2 .child2-right button
+{
+	height: 40px;
+	width: 40px;
+	font-size: 25px;
+	color: green;
+}
+.child3
+{
+	width: 100%;
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: space-evenly;
+	align-items: center;
+	margin-top: 50px;
+}
+.child3-right button
+{
+	padding: 10px 15px;
+	border-radius: 50px;
+	background-color: rgba(107, 194, 161, 1);
+	color: white;
+	border: none;
+	outline:none;
+}
+.child4
+{
+	display: flex;
+	justify-content: space-evenly;
+	align-items: center;
+}
+@media(max-width: 992px)
+{
+	.child4
+	{
+		flex-direction: column;
+	}
+	.ishu
+	{
+		padding: 10px 40px;
+		text-align: justify;
+	}
+	.child5 
+	{
+		flex-direction: column;
+	}
+	.child6-top .btn2
+	{
+		display: none;
+	}
+	.child6 .child6-bottom
+	{
+		flex-direction: column;
+		gap: 20px;
+	}
+}
+.child5 
+{
+	width: 100%;
+	margin-top: 50px;
+	display: flex;
+	justify-content: space-evenly;
+	align-items: center;
+}
+.child5-left
+{
+	width: 60%;
+}
+.child5-left i  
+{
+	color: rgba(107, 194, 161, 1);
+}
+.child5-left ul li
+{
+	padding: 10px;
+}
+.child5-left h1
+{
+	margin-bottom: 30px;
+}
+.child6
+{
+	width: 100%;
+	background-color: rgb(230, 245, 239);
+}
+.child6-top
+{
+	width: 100%;
+	text-align: center;
+}
+.btn1
+{
+	padding: 15px 10% 15px 20px;
+	border: none;
+	outline: none;
+	background-color: white;
+	border-radius: 10px;
+	box-shadow: 0 0 10px 0 wheat;
+}
+.btn2
+{
+	padding: 10px 20px;
+	color: white;
+	background-color: rgba(107, 194, 161, 1);
+	border-radius: 10px;
+	border: none;
+	outline: none;
+	margin-left: -110px;
+}
+
+.child6 .child6-bottom
+{
+	display: flex;
+	justify-content: space-evenly;
+	align-items: center;
+	margin-top: 50px;
+	margin-bottom: 100px;
+}
+.hey
+{
+	height: 590px;
+	width: 350px;
+	border-radius: 10px;
+	background-color: white;
+}
+.ph-top
+{
+	text-align: center;
+	margin-top: 20px;
+}
+.ph-bot
+{
+	width: 300px;
+	margin: 80px 10px 0 22px;
+	padding: 20px;
+	background-color: rgb(247, 249, 250);
+	border-radius: 10px;
+}
+.ph-bot ul li
+{
+	padding: 10px 0;
+}
+.ph-bot i  
+{
+	color: rgba(107, 194, 161, 1);
+}
+.ph-bot button
+{
+	width: 100%;
+	padding: 15px 0;
+	font-size: 20px;
+	color: rgba(107, 194, 161, 1);
+	border-radius: 15px;
+	border: none;
+	margin-top: 30px;
+}
+.ph2
+{
+	background-color: rgba(107, 194, 161, 1);
+	color: white;
+}
+.ph2 .ph-bot
+{
+	color: black;
+	background-color: white;
+}
+.ph2 .ph-bot button
+{
+	color: white;
+	background-color: rgba(107, 194, 161, 1);
+}
+
+.child7 
+{
+	width: 100%;
+	background-color: rgba(22, 28, 40, 1);
+	color: white;
+}
+.child7-left
+{
+	width: 50%;
+}
+.spec li 
+{
+	display: inline;
+	padding: 0 10px;
+}
+.spec img 
+{
+	height: 66px;
+	width: 66px;
+	border-radius: 100%;
+}
+.spec i 
+{
+	height: 100px;
+	width: 100px;
+}
+
+.child7 
+{
+	width: 100%;
+	display: flex;
+	justify-content: space-around;
+}
+.child7-left
+{
+	padding: 10px;
+	padding-top: 50px;
+}
+.child7-left ul 
+{
+	flex-wrap: wrap;
+}
+.child7-left input 
+{
+	padding: 18px 20% 13px 10px;
+	border-radius: 40px;
+	background:transparent;
+	border: 1px solid white;
+}
+.child7-right
+{
+	margin-top: 50px;
+}
+.child7-right .top 
+{
+	height: 400px;
+	width: 380px;
+	border-radius: 10px;
+	background-color: rgb(34, 41, 56);
+}
+.top form label
+{
+	display: block;
+}
+.top form
+{
+	line-height: 35px;
+	margin-left: 30px;
+}
+.top input
+{
+	padding: 10px;
+	width: 85%;
+	border-radius: 10px;
+}
+form .vaishu
+{
+	padding: 20px 10px;
+}
+.top button 
+{
+	width: 85%;
+	padding: 10px;
+	margin-top: 15px;
+	color: white;
+	background-color: rgb(83, 189, 148);
+}
+@media(max-width: 992px)
+{
+	.child7 
+	{
+		flex-direction: column;
+	}
+	.child7-left 
+	{
+		width: 100%;
+	}
+	.child7-right 
+	{
+		width: 100%;
+	}
+}
